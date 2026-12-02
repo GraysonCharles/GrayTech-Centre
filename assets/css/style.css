@@ -1233,3 +1233,35 @@ a {
     padding: 70px 0;
   }
 }
+
+
+/* CONTACT SECTION - IMPROVED DESIGN */
+#contact {
+    background: linear-gradient(
+        135deg,
+        #071f24,
+        #0b4545,
+        #087c70
+    );
+    color: #ffffff;
+}
+
+#contact .section-header h2 {
+    color: #ffffff;
+}
+
+#contact .section-header p {
+    color: #d4e8e5;
+}
+
+#contact .section-header .section-tag {
+    color: #b4dc55;
+}
+
+#contact .contact-info h3 {
+    color: #ffffff;
+}
+
+#contact .contact-info p {
+    color: #d4e8e5;
+}

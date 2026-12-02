@@ -1265,3 +1265,95 @@ a {
 #contact .contact-info p {
     color: #d4e8e5;
 }
+
+/* CONTACT SECTION - FINAL LAYOUT FIX */
+
+#contact {
+    background: linear-gradient(
+        135deg,
+        #071B20 0%,
+        #0B4545 55%,
+        #08766B 100%
+    );
+    color: #FFFFFF;
+    overflow: hidden;
+}
+
+#contact .container {
+    width: 90%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#contact .section-heading {
+    text-align: center;
+}
+
+#contact .section-heading h2 {
+    color: #FFFFFF;
+}
+
+#contact .section-heading p {
+    color: #D4E8E5;
+}
+
+#contact .section-label {
+    color: #B4DC55;
+}
+
+#contact .contact-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 50px;
+    align-items: start;
+}
+
+#contact .contact-info {
+    min-width: 0;
+    text-align: left;
+}
+
+#contact .contact-info h3 {
+    color: #FFFFFF;
+}
+
+#contact .contact-description,
+#contact .contact-item p {
+    color: #D4E8E5;
+    overflow-wrap: anywhere;
+}
+
+#contact .contact-item {
+    min-width: 0;
+}
+
+#contact .contact-form-box {
+    min-width: 0;
+    width: 100%;
+    background: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.18);
+}
+
+@media (max-width: 800px) {
+    #contact .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 35px;
+    }
+
+    #contact .contact-form-box {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    #contact {
+        padding: 70px 0;
+    }
+
+    #contact .container {
+        width: 92%;
+    }
+}

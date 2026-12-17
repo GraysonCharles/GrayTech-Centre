@@ -46,7 +46,7 @@ if (contactForm) {
     const subject = document.getElementById("subject").value.trim();
     const message = document.getElementById("message").value.trim();
 
-    const companyEmail = "graytechcentre@gmail.com";
+    const companyEmail = "graymdigo@gmail.com";
 
     const body = 
       `Name: ${name}\n` +
